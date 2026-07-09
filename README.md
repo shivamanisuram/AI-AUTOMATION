@@ -4,6 +4,12 @@ Playwright automation covering:
 - **Use Case 1 (UI):** Form Builder → drag/drop textboxes → configure properties → Rules Builder (Rule1/Rule2/Rule3, conditions, AND/OR mode, Set Value action, Add Rule Below context menu).
 - **Use Case 2 (API):** Authenticate → create a Learning Instance (document type `Invoice`) → validate status codes, response schema, and functional correctness.
 
+## Test Execution Output
+
+All test cases are passing.
+
+![Playwright passed test report](assets/playwright-report-passed.png)
+
 ## Framework & Tools
 - **Playwright** (JavaScript) — `@playwright/test`
 - Page Object Model: `pages/` (UI) + `utils/apiClient.js` (API)
