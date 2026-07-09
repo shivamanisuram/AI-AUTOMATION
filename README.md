@@ -6,9 +6,12 @@ Playwright automation covering:
 
 ## Test Execution Output
 
-All test cases are passing.
+GitHub Actions runs all Playwright test cases on every push to `main`.
 
-![Playwright passed test report](assets/playwright-report-passed.png)
+Open **Actions** -> **Playwright Tests** -> latest run to see:
+- passed/failed test status
+- full execution logs
+- downloadable `playwright-html-report` artifact
 
 ## Framework & Tools
 - **Playwright** (JavaScript) — `@playwright/test`
